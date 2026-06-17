@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+
+<html lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Beri Kopi - Bandung</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,700;1,400;1,500;1,700&amp;family=DM+Mono:ital,wght@0,400;0,500;1,400;1,500&amp;family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-dim": "#dcd9d9",
+                        "primary-fixed-dim": "#ffb4a9",
+                        "error": "#ba1a1a",
+                        "on-surface-variant": "#59413d",
+                        "on-secondary-fixed": "#1a1c1b",
+                        "on-primary": "#ffffff",
+                        "inverse-on-surface": "#f3f0ef",
+                        "surface-container": "#f0eded",
+                        "background": "#fcf9f8",
+                        "surface-white": "#FFFFFF",
+                        "secondary": "#5e5e5d",
+                        "inverse-surface": "#313030",
+                        "surface-container-low": "#f6f3f2",
+                        "inverse-primary": "#ffb4a9",
+                        "on-error": "#ffffff",
+                        "outline": "#8d706c",
+                        "on-secondary-container": "#626361",
+                        "brand-red-dark": "#922B21",
+                        "surface-container-highest": "#e5e2e1",
+                        "on-tertiary": "#ffffff",
+                        "on-secondary-fixed-variant": "#464746",
+                        "on-secondary": "#ffffff",
+                        "primary": "#9e2016",
+                        "surface-bright": "#fcf9f8",
+                        "secondary-container": "#e0dfde",
+                        "text-body": "#4A4A4A",
+                        "secondary-fixed": "#e3e2e0",
+                        "surface-container-lowest": "#ffffff",
+                        "text-muted": "#9B9B9B",
+                        "tertiary": "#624c4a",
+                        "on-surface": "#1c1b1b",
+                        "primary-container": "#c0392b",
+                        "on-error-container": "#93000a",
+                        "tertiary-fixed": "#fadbd8",
+                        "primary-fixed": "#ffdad5",
+                        "surface-container-high": "#eae7e7",
+                        "surface-variant": "#e5e2e1",
+                        "on-tertiary-fixed": "#281716",
+                        "on-tertiary-container": "#ffe5e2",
+                        "border-light": "#E8E4E0",
+                        "outline-variant": "#e1bfb9",
+                        "on-tertiary-fixed-variant": "#574240",
+                        "tertiary-container": "#7c6462",
+                        "error-container": "#ffdad6",
+                        "surface-tint": "#b02d21",
+                        "on-background": "#1c1b1b",
+                        "on-primary-fixed": "#410000",
+                        "tertiary-fixed-dim": "#ddc0bd",
+                        "on-primary-fixed-variant": "#8e130c",
+                        "on-primary-container": "#ffe5e1",
+                        "surface": "#fcf9f8",
+                        "secondary-fixed-dim": "#c7c6c5"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "edge-margin-mobile": "24px",
+                        "edge-margin-desktop": "80px",
+                        "section-gap-mobile": "64px",
+                        "layout-gap": "32px",
+                        "component-gap": "16px",
+                        "section-gap-desktop": "96px",
+                        "container-max-width": "1280px",
+                        "unit": "4px"
+                    },
+                    "fontFamily": {
+                        "quote-lg": ["Playfair Display"],
+                        "mono-label": ["DM Mono"],
+                        "h2": ["Playfair Display"],
+                        "caption": ["DM Sans"],
+                        "h2-mobile": ["Playfair Display"],
+                        "body-lg": ["DM Sans"],
+                        "nav-label": ["DM Sans"],
+                        "h1": ["Playfair Display"],
+                        "h1-mobile": ["Playfair Display"],
+                        "body-sm": ["DM Sans"],
+                        "body-md": ["DM Sans"]
+                    },
+                    "fontSize": {
+                        "quote-lg": ["36px", { "lineHeight": "1.35", "fontWeight": "400" }],
+                        "mono-label": ["11px", { "lineHeight": "1.0", "letterSpacing": "0.15em", "fontWeight": "400" }],
+                        "h2": ["44px", { "lineHeight": "1.15", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "caption": ["13px", { "lineHeight": "1.0", "letterSpacing": "0.1em", "fontWeight": "400" }],
+                        "h2-mobile": ["30px", { "lineHeight": "1.15", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "body-lg": ["18px", { "lineHeight": "1.7", "fontWeight": "400" }],
+                        "nav-label": ["14px", { "lineHeight": "1.0", "letterSpacing": "0.08em", "fontWeight": "500" }],
+                        "h1": ["64px", { "lineHeight": "1.15", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "h1-mobile": ["40px", { "lineHeight": "1.15", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "body-sm": ["14px", { "lineHeight": "1.7", "fontWeight": "400" }],
+                        "body-md": ["16px", { "lineHeight": "1.7", "fontWeight": "400" }]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'DM Sans', sans-serif; background-color: #fcf9f8; color: #1c1b1b; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+        .red-italic { color: #C0392B; font-style: italic; }
+        .reveal { opacity: 0; transform: translateY(30px); transition: all 0.8s ease-out; }
+        .reveal.active { opacity: 1; transform: translateY(0); }
+        .card-hover { transition: all 0.3s ease; }
+        .card-hover:hover { border-color: #C0392B; box-shadow: 0 4px 16px rgba(192, 57, 43, 0.08); }
+        .btn-primary { background-color: #C0392B; color: white; border-radius: 4px; transition: all 0.2s; }
+        .btn-primary:hover { background-color: #922B21; transform: translateY(-1px); }
+        .nav-link { position: relative; }
+        .nav-link::after { content: ''; position: absolute; bottom: -4px; left: 0; width: 0; height: 2px; background-color: #C0392B; transition: width 0.3s ease; }
+        .nav-link:hover::after, .nav-link.active::after { width: 100%; }
+        
+        .masonry-grid { display: flex; flex-direction: column; gap: 32px; }
+        @media (min-width: 768px) {
+            .masonry-grid { flex-direction: row; }
+            .masonry-column { flex: 1; display: flex; flex-direction: column; gap: 32px; }
+        }
+    </style>
+</head>
+<body class="antialiased font-body-md text-text-body">
+<!-- TopNavBar -->
+<nav class="bg-surface-white/90 backdrop-blur-md full-width top-0 sticky z-50 border-b border-border-light flat no shadows flex justify-between items-center h-20 px-edge-margin-mobile md:px-edge-margin-desktop max-w-container-max-width mx-auto">
+<div class="text-body-lg font-h2 text-on-surface after:content-['•'] after:text-primary after:ml-0.5">Beri Kopi</div>
+<ul class="hidden md:flex gap-layout-gap">
+<li><a class="font-nav-label text-nav-label uppercase tracking-widest text-primary border-b-2 border-primary pb-1 active" href="#">Our Story</a></li>
+<li><a class="font-nav-label text-nav-label uppercase tracking-widest text-on-surface-variant hover:text-primary transition-colors duration-300 nav-link" href="#">Menu</a></li>
+<li><a class="font-nav-label text-nav-label uppercase tracking-widest text-on-surface-variant hover:text-primary transition-colors duration-300 nav-link" href="#">Atmosphere</a></li>
+<li><a class="font-nav-label text-nav-label uppercase tracking-widest text-on-surface-variant hover:text-primary transition-colors duration-300 nav-link" href="#">Location</a></li>
+</ul>
+<button class="btn-primary font-nav-label px-6 py-3 uppercase tracking-widest hidden md:block">Visit Us</button>
+<button class="md:hidden text-on-surface">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</nav>
+<!-- Hero Section -->
+<header class="py-section-gap-mobile md:py-section-gap-desktop px-edge-margin-mobile md:px-edge-margin-desktop max-w-container-max-width mx-auto reveal">
+<div class="grid md:grid-cols-2 gap-layout-gap items-center">
+<div class="space-y-8 pr-0 md:pr-12">
+<span class="font-mono-label text-mono-label text-text-muted uppercase tracking-widest">— Bandung, Sejak 2019</span>
+<h1 class="font-h1-mobile md:font-h1 text-h1-mobile md:text-h1 text-on-surface">
+                    Kopi yang <span class="red-italic">jujur.</span><br/>
+                    Ruang yang <span class="red-italic">tenang.</span>
+</h1>
+<p class="font-body-lg text-body-lg text-text-body max-w-md">
+                    Di Beri Kopi, kami percaya bahwa secangkir kopi yang baik membutuhkan waktu, dedikasi, dan ruang yang nyaman untuk dinikmati.
+                </p>
+<div class="flex items-center gap-6 pt-4">
+<button class="btn-primary font-nav-label px-8 py-4 uppercase tracking-widest">Lihat Menu</button>
+<a class="font-nav-label text-primary uppercase tracking-widest border-b border-primary pb-1 hover:text-brand-red-dark hover:border-brand-red-dark transition-colors" href="#">Kunjungi Kami</a>
+</div>
+</div>
+<div class="relative w-full aspect-[3/4] rounded-none rounded-r-[24px] overflow-hidden">
+<img alt="Close up of a barista pouring latte art in a white ceramic cup inside a warm, naturally lit cafe environment with wooden textures and soft morning light. The mood is calm and inviting, reflecting a minimalist and premium aesthetic with subtle red accents in the decor." class="w-full h-full object-cover" data-alt="A beautiful, high-quality image of a barista pouring latte art in a cozy, naturally lit cafe in Bandung. The setting is warm and inviting, featuring natural wood textures and minimalist decor. Soft, diffused morning light streams through large windows, creating a calm and premium atmosphere. The scene captures the artisanal dedication to coffee making, aligning perfectly with a clean, editorial-grade visual style with subtle hints of deep red." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCb7Ub0CXZTqsmp9xyg5bSPJpBdLSI4TtLhasOVjI0ZUkAUs45Sdzd4mdXQLJvmbFKFzKmgWPG-6JYMKt5aZ9Ax3vornyQpCugc-uHAGoZYp_z6_mCz5Sd8mRbFNJ1R7NFfdFUa3uT1rEKbb_1IU78q2V5TrAS5W_R3FUi9m8mgQ2SHRV7zoHOqftNetOd58oTJ8vZ72pp6NgyM9BOeagQqjoKAy3hwjrKdIC2FZBs9CO8gtiYl2CrsT1ErjvNlkl_4Yo2zw4nyXF8x"/>
+</div>
+</div>
+</header>
+<!-- Signature Statement -->
+<section class="bg-surface-container-low py-section-gap-mobile md:py-section-gap-desktop px-edge-margin-mobile md:px-edge-margin-desktop reveal">
+<div class="max-w-4xl mx-auto text-center flex flex-col items-center">
+<h2 class="font-quote-lg text-quote-lg text-on-surface italic mb-8">
+                "Kami tidak memburu tren. Kami meracik apa yang kami percaya layak kamu minum."
+            </h2>
+<div class="w-10 h-1 bg-primary"></div>
+</div>
+</section>
+<!-- Menu Selection -->
+<section class="py-section-gap-mobile md:py-section-gap-desktop px-edge-margin-mobile md:px-edge-margin-desktop max-w-container-max-width mx-auto reveal">
+<div class="flex justify-between items-end mb-12 border-b border-border-light pb-4">
+<h2 class="font-h2-mobile md:font-h2 text-h2-mobile md:text-h2 text-on-surface">Pilihan <span class="red-italic">Seduhan</span></h2>
+<a class="font-nav-label text-primary uppercase tracking-widest hidden md:block" href="#">Menu Lengkap</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+<!-- Menu Item 1 -->
+<div class="bg-surface-white border border-border-light rounded-lg p-6 card-hover flex gap-6 items-center">
+<img alt="A top-down view of a perfectly poured flat white in a ceramic cup." class="w-20 h-20 rounded-full object-cover shrink-0" data-alt="A close-up, top-down view of a classic flat white coffee in a rustic ceramic cup, placed on a light wooden table. The lighting is soft and natural, emphasizing the creamy texture of the milk and the rich crema. The mood is simple, artisanal, and premium." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDIhc7jTzUbjjNoMRnbNoYH4ENRsRkUItZ_Boz5BSk68YjLdOOk1qfmHlSCeHexoAGtFnhJe6M6wdSJ_8elNZ1GKnmT3cXhojf7KhKIh69hDNQWwWrwxJ2B-kzQP_GW7ujdYR9pVErYFiqkrSwkA-EpHoaKAWGVo1Z84oyTW0NZrG68yD5w6jJs1TybDadNb6s_0fW1rJadpIJl1Kr2DGvvT2-MoGmenUp0RvnoSao51gnpGziTmYDSRwk4VOop4hd2WcV0c1vDt6LP"/>
+<div>
+<h3 class="font-nav-label text-nav-label text-on-surface uppercase tracking-widest mb-2 flex items-center gap-2">
+                        Filter Manual <span class="text-primary text-xl leading-none">•</span>
+</h3>
+<p class="font-body-sm text-body-sm text-text-muted mb-3 line-clamp-2">Biji kopi pilihan yang diseduh perlahan untuk menonjolkan karakter aslinya.</p>
+<span class="font-mono-label text-mono-label text-primary uppercase">Mulai Rp 35.000</span>
+</div>
+</div>
+<!-- Menu Item 2 -->
+<div class="bg-surface-white border border-border-light rounded-lg p-6 card-hover flex gap-6 items-center">
+<img alt="A glass of iced latte with milk swirling into espresso." class="w-20 h-20 rounded-full object-cover shrink-0" data-alt="A macro shot of an iced latte in a clear glass, showing the beautiful swirling gradient of dark espresso mixing into cold milk over ice cubes. The background is a clean, bright minimalist setting. The aesthetic is refreshing, modern, and high-quality." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCMkhpYhPF3eYlzF9-UVFd3UmIddJwnDU5MUyq8X47hJvg_wd8WD1CSccyTubmF83PpVu5d75KTqc6XNY6go8oInPLimyLMdKT6n5lq7b_3DA9OFUasCp14qdMY5x4BO82wWNLxDCYnREdlGdW3ghWpUR8OQYLn1-4GgABL9hJlXzg7kfiyBhZQoC9UacfTpFxHqZ9PhWhymS1MY77U3T4s-mJglT3nWihQk0dyOG9_PMpWlMyv4d01fK4I0vZ4Dg7GzdlbxUxdgXub"/>
+<div>
+<h3 class="font-nav-label text-nav-label text-on-surface uppercase tracking-widest mb-2 flex items-center gap-2">
+                        Es Kopi Susu Beri <span class="text-primary text-xl leading-none">•</span>
+</h3>
+<p class="font-body-sm text-body-sm text-text-muted mb-3 line-clamp-2">Keseimbangan sempurna antara espresso pekat, susu creamy, dan gula aren organik.</p>
+<span class="font-mono-label text-mono-label text-primary uppercase">Rp 28.000</span>
+</div>
+</div>
+<!-- Menu Item 3 -->
+<div class="bg-surface-white border border-border-light rounded-lg p-6 card-hover flex gap-6 items-center">
+<img alt="A warm buttery croissant on a ceramic plate." class="w-20 h-20 rounded-full object-cover shrink-0" data-alt="A flaky, golden-brown butter croissant served on a textured white ceramic plate. The lighting highlights the crisp layers of the pastry, set against a warm, minimalist cafe table setting. The mood is comforting, artisanal, and perfectly suited for a morning coffee pairing." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBVtrNdxtRhknT-rtwjSv1hTOXVkA7esAKMnDw5Irbn1CrWzvKl-HKjj_WsnAPOcC6AkhGfzNqnYHVCXPEIgjlubZHiDbc1thDgchQD61hasnoTwZ_wzW3-HKP46GV_3xIStEGOQ9llcctOG5LLLItpKQuxcJQliiclKvvt5SucF_Tpgt53VvOtKdTILuY_BuBgXCEOE9VGyd5eFXb8RtUV1I5dGZQN0m75zYQ6J9YyHdSPFBMfime8pT3Cb8GnrHKW2pMA20HluMEn"/>
+<div>
+<h3 class="font-nav-label text-nav-label text-on-surface uppercase tracking-widest mb-2 flex items-center gap-2">
+                        Butter Croissant
+                    </h3>
+<p class="font-body-sm text-body-sm text-text-muted mb-3 line-clamp-2">Dipanggang segar setiap pagi. Renyah di luar, lembut dan berongga di dalam.</p>
+<span class="font-mono-label text-mono-label text-primary uppercase">Rp 25.000</span>
+</div>
+</div>
+<!-- Menu Item 4 -->
+<div class="bg-surface-white border border-border-light rounded-lg p-6 card-hover flex gap-6 items-center">
+<img alt="A cup of black coffee." class="w-20 h-20 rounded-full object-cover shrink-0" data-alt="A simple, elegant cup of black coffee in a minimalist white mug, resting on a wooden saucer. The scene is lit by soft, bright natural light, emphasizing clarity and quality. The overall aesthetic is clean, modern, and focused on the essence of the drink." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDNc96GUa6i9aB32_muOH6rAGlFhksN4voozhvP5xEnv_gKNiHnQgIPy0mT_dlCKxYLHaIWELRwddbln8YXOJ9-l37MpCVCtUwO_bWBZKkVWk2yBarfBK91Dmltjuj4FE6RLMSjSENMKaAY-1SV2s6RoWPv9ZY6KB6P56aA4--JojkZeyGmtixa8T6JQcqKkjqICK4cDtDfPBkPI-pjkKUZcxs-YEhnp1HiIFChxd5q7YQAwvefHG_9Hcd_1tJD4Wf9TgfDh-61Mb4o"/>
+<div>
+<h3 class="font-nav-label text-nav-label text-on-surface uppercase tracking-widest mb-2 flex items-center gap-2">
+                        Long Black
+                    </h3>
+<p class="font-body-sm text-body-sm text-text-muted mb-3 line-clamp-2">Espresso ganda dituangkan ke atas air panas untuk crema yang utuh.</p>
+<span class="font-mono-label text-mono-label text-primary uppercase">Rp 25.000</span>
+</div>
+</div>
+<div class="md:col-span-2 lg:col-span-1 flex items-center justify-center p-6 border border-transparent">
+<a class="font-nav-label text-primary uppercase tracking-widest border-b border-primary pb-1 hover:text-brand-red-dark hover:border-brand-red-dark transition-colors flex items-center gap-2" href="#">
+                    Lihat Semua Menu <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</a>
+</div>
+</div>
+</section>
+<!-- Ambiance Gallery -->
+<section class="bg-surface-container-low py-section-gap-mobile md:py-section-gap-desktop px-edge-margin-mobile md:px-edge-margin-desktop reveal">
+<div class="max-w-container-max-width mx-auto">
+<div class="masonry-grid">
+<!-- Col 1 -->
+<div class="masonry-column">
+<div class="bg-surface-white p-8 rounded-lg mb-8">
+<span class="font-mono-label text-mono-label text-primary uppercase tracking-widest mb-4 block">Atmosfer</span>
+<h2 class="font-h2-mobile md:font-h2 text-h2-mobile md:text-h2 text-on-surface mb-4">
+                            Ruang yang Kami <span class="red-italic">Rancang</span> untuk Kamu
+                        </h2>
+<p class="font-body-lg text-body-lg text-text-body">
+                            Sebuah tempat pelarian sejenak dari hiruk-pikuk kota. Desain minimalis yang hangat, cahaya alami yang melimpah, dan aroma kopi yang menenangkan pikiran.
+                        </p>
+</div>
+<img alt="Interior view of a modern cafe with wooden furniture." class="w-full rounded-lg object-cover" data-alt="A wide interior shot of a modern, minimalist cafe filled with natural light. The space features clean lines, light wood furniture, and subtle indoor plants. The atmosphere is quiet, serene, and sophisticated, reflecting a premium editorial design style with hints of warm white and deep red tones." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAtTsCFvprlZXOrEYSFogQ-7_1weQsNZ7_phCr-UZ931lSJgIlvCKAjijDYNW4fqxfh05GQM4Xq1QtdWkI8dVRxkoh81WohmH2DyaYwozSoffs9t7bjg9S-IZXwx-R74LOXUTFKKbPXBIE2mu0Bi8qp7pyaGwjty82yt_A311cfq04qrBXyuSh_FN9GOhkM2FbE5QnQT8ukBdRtctVJmvktykeae0CcTVZ9Xj2oOsb3jTpbKA23EmZ0D-QdvRdr-vmXNgoAU6c6SCJu"/>
+</div>
+<!-- Col 2 -->
+<div class="masonry-column">
+<img alt="Close up of coffee beans being roasted." class="w-full rounded-lg object-cover h-[400px]" data-alt="A high-quality, detailed close-up of premium coffee beans resting in a rustic wooden bowl. The lighting is dramatic yet soft, highlighting the rich, oily texture of the dark roasted beans. The mood is artisanal and grounded, fitting perfectly within a clean, modern visual narrative." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAkD_DtDZ-5YEzLW1g-9uYMrW1LxQNgC7m3xTSAIU0KvNKKqDqFOnCfwuTC_FVlDu1Wm-rFQ4s69m287vEfC6Cn6sy3gtSKlkJ40pCCsMb8qtoRNLnry1vkip_uHLOYZHwqjmfNJkoMIKNuH04qVsoCH0PuSv0SxakpwYfmcDjKbqnumCj7Ju4ZFvYqDM0QABN1tCLtaF2ndtYitVGXSGjkAu_mqkXMg4os_qTIB7ToO208O-x7wz5Tiee-tQDz1ABZ8EM8EZAxBqmr"/>
+<img alt="People sitting by the window in a cafe." class="w-full rounded-lg object-cover flex-grow" data-alt="A candid, atmospheric shot of people enjoying their coffee while sitting by a large window in a beautifully designed cafe. The natural sunlight creates soft shadows, enhancing the calm and focused mood. The aesthetic is modern editorial, emphasizing quiet confidence and minimalist design." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC5D3Gxa4JvUIP3rpzvhZQvEVXSMu1NMH-_4V2AFKFW2N_QGjm41krKHMrvbbOBTtWWWESgoYYOYn8gnOkwhn6NEdg7gtEk5t3c1C0XSXtLLGS1dKGbTUAQngIrJOT1H59TUP1TfbT925M0C2QlhT9QpUu3OWibYjuu2pw7VB7zwUv1Uyk42V5XZxPfUtl9F3THFmnyNe7ocQrhAEx-SVHo2VGGAY5Pyy6UQsR6cM2amJtKoUjM_4hct-wiE-vgbeRg0xgIQk7f2Qey"/>
+</div>
+<!-- Col 3 -->
+<div class="masonry-column hidden lg:flex">
+<img alt="A barista preparing coffee behind the counter." class="w-full rounded-lg object-cover h-[600px]" data-alt="An elegant, softly lit shot of a focused barista meticulously preparing pour-over coffee behind a clean, minimalist wooden counter. The scene conveys dedication and craftsmanship, set in a bright, modern light-mode environment with subtle, sophisticated branding elements." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB0uzB7evd7POxQtBaOP0J4E2LlIar5LotJMAp1xoWZOqS2ZRjYPb9zZnOJ2h1aiSScA-VqFMXq-l1yi9mKuegVeo8cEmXkjN0L1ct-nNVtTqeDsVQtzCnoMir957RWz0cNaSN-6k9ix81fPCyRMBxuRXnUQhayMnAA-DUSZye8aQ98eoPNricSkJJ-fN7BCXv1-sXrGgeG13VDQuec6Hfl14LfuaxDL8ewgDUHQi7xTnLUFuBtDZh8QXG-usnHgzTfIMNhvllVBS9W"/>
+</div>
+</div>
+</div>
+</section>
+<!-- Final CTA -->
+<section class="bg-primary-container text-on-primary py-section-gap-mobile md:py-section-gap-desktop px-edge-margin-mobile md:px-edge-margin-desktop text-center reveal">
+<h2 class="font-h1-mobile md:font-h1 text-h1-mobile md:text-h1 italic mb-8">Siap Singgah?</h2>
+<button class="bg-surface-white text-primary-container font-nav-label px-8 py-4 uppercase tracking-widest rounded transition-transform hover:scale-105">Temukan Lokasi Kami</button>
+</section>
+<!-- Footer -->
+<footer class="bg-inverse-surface text-secondary-fixed-dim full-width py-section-gap-mobile md:py-section-gap-desktop flex flex-col md:flex-row justify-between items-center gap-layout-gap px-edge-margin-mobile md:px-edge-margin-desktop max-w-container-max-width mx-auto border-t border-border-light flat no shadows">
+<div class="font-h2 text-h2-mobile text-primary-fixed-dim italic">Beri Kopi</div>
+<div class="font-body-sm text-body-sm">© 2024 Beri Kopi Specialty Cafe. Locally Rooted.</div>
+<ul class="flex gap-6">
+<li><a class="font-body-sm text-body-sm text-text-muted hover:text-primary transition-colors opacity-80 hover:opacity-100" href="#">Privacy Policy</a></li>
+<li><a class="font-body-sm text-body-sm text-text-muted hover:text-primary transition-colors opacity-80 hover:opacity-100" href="#">Contact</a></li>
+<li><a class="font-body-sm text-body-sm text-text-muted hover:text-primary transition-colors opacity-80 hover:opacity-100" href="#">Careers</a></li>
+</ul>
+</footer>
+<script>
+        document.addEventListener("DOMContentLoaded", () => {
+            const reveals = document.querySelectorAll(".reveal");
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add("active");
+                    }
+                });
+            }, { threshold: 0.1 });
+            
+            reveals.forEach(reveal => {
+                observer.observe(reveal);
+            });
+        });
+    </script>
+</body></html>
